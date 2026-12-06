@@ -1,21 +1,25 @@
 {
-	"nodes":[
-		{"id":"ordered","type":"file","file":"Действительные числа как упорядоченное поле.md","x":-450,"y":0,"width":300,"height":120},
-		{"id":"completeness","type":"file","file":"Полнота действительных чисел.md","x":0,"y":0,"width":320,"height":130},
-		{"id":"sup","type":"file","file":"Точная верхняя грань (sup).md","x":450,"y":-220,"width":280,"height":110},
-		{"id":"inf","type":"file","file":"Точная нижняя грань (inf).md","x":450,"y":220,"width":280,"height":110},
-		{"id":"consequences","type":"file","file":"Следствия полноты.md","x":450,"y":0,"width":280,"height":110},
-		{"id":"sequences","type":"file","file":"Последовательности.md","x":900,"y":0,"width":280,"height":110},
-		{"id":"nested","type":"file","file":"Вложенные отрезки.md","x":900,"y":220,"width":280,"height":110},
-		{"id":"limit","type":"file","file":"Предел последовательности.md","x":1350,"y":-80,"width":1330,"height":1360}
+	"nodes": [
+		{"id":"ordered","type":"text","x":0,"y":0,"width":330,"height":160,"text":"**[Действительные числа как упорядоченное поле](obsidian://open?vault=MathAnalVault&file=%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%20%D0%BA%D0%B0%D0%BA%20%D1%83%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%BF%D0%BE%D0%BB%D0%B5.md)**\n\nПорядок и арифметические операции в $\\mathbb R$."},
+		{"id":"sup","type":"text","x":-410,"y":210,"width":330,"height":160,"text":"**[Точная верхняя грань (sup)](obsidian://open?vault=MathAnalVault&file=%D0%A2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D1%8F%D1%8F%20%D0%B3%D1%80%D0%B0%D0%BD%D1%8C%20%28sup%29.md)**\n\nНаименьшая из всех верхних граней множества."},
+		{"id":"inf","type":"text","x":0,"y":210,"width":330,"height":160,"text":"**[Точная нижняя грань (inf)](obsidian://open?vault=MathAnalVault&file=%D0%A2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F%20%D0%BD%D0%B8%D0%B6%D0%BD%D1%8F%D1%8F%20%D0%B3%D1%80%D0%B0%D0%BD%D1%8C%20%28inf%29.md)**\n\nНаибольшая из всех нижних граней множества."},
+		{"id":"sequences","type":"text","x":410,"y":210,"width":330,"height":160,"text":"**[Последовательности](obsidian://open?vault=MathAnalVault&file=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.md)**\n\nНатуральному номеру $n$ сопоставлен член $a_n$."},
+		{"id":"completeness","type":"text","x":-410,"y":430,"width":330,"height":160,"text":"**[Полнота действительных чисел](obsidian://open?vault=MathAnalVault&file=%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D1%82%D0%B0%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D1%87%D0%B8%D1%81%D0%B5%D0%BB.md)**\n\nУ каждого непустого ограниченного сверху множества действительных чисел есть супремум."},
+		{"id":"limit","type":"text","x":410,"y":430,"width":330,"height":160,"text":"**[Предел последовательности](obsidian://open?vault=MathAnalVault&file=%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.md)**\n\nПри $n\\to\\infty$ члены $a_n$ приближаются к $A$ в смысле определения предела."},
+		{"id":"consequences","type":"text","x":-410,"y":670,"width":330,"height":160,"text":"**[Следствия полноты](obsidian://open?vault=MathAnalVault&file=%D0%A1%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F%20%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D1%82%D1%8B.md)**\n\nКакие свойства числовой прямой следуют из её полноты?"},
+		{"id":"archimedes","type":"text","x":-615,"y":885,"width":330,"height":160,"text":"**[Архимедово свойство](obsidian://open?vault=MathAnalVault&file=%D0%90%D1%80%D1%85%D0%B8%D0%BC%D0%B5%D0%B4%D0%BE%D0%B2%D0%BE%20%D1%81%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE.md)**\n\nДля каждого $x\\in\\mathbb R$ найдётся $n\\in\\mathbb N$, для которого $n>x$."},
+		{"id":"nested","type":"text","x":-205,"y":885,"width":330,"height":160,"text":"**[Вложенные отрезки](obsidian://open?vault=MathAnalVault&file=%D0%92%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BE%D1%82%D1%80%D0%B5%D0%B7%D0%BA%D0%B8.md)**\n\nЕсли длины вложенных замкнутых отрезков стремятся к нулю, у них ровно одна общая точка."},
+		{"id":"rational-density","type":"text","x":-615,"y":1115,"width":330,"height":160,"text":"**[Плотность рациональных чисел](obsidian://open?vault=MathAnalVault&file=%D0%9F%D0%BB%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D1%87%D0%B8%D1%81%D0%B5%D0%BB.md)**\n\nДля любых действительных $a<b$ найдётся рациональное $q$, для которого $a<q<b$."}
 	],
-	"edges":[
-		{"id":"e1","fromNode":"ordered","fromSide":"right","toNode":"completeness","toSide":"left"},
-		{"id":"e2","fromNode":"completeness","fromSide":"right","toNode":"sup","toSide":"left"},
-		{"id":"e3","fromNode":"completeness","fromSide":"right","toNode":"inf","toSide":"left"},
-		{"id":"e4","fromNode":"completeness","fromSide":"right","toNode":"consequences","toSide":"left"},
-		{"id":"e5","fromNode":"consequences","fromSide":"right","toNode":"sequences","toSide":"left"},
-		{"id":"e6","fromNode":"sequences","fromSide":"bottom","toNode":"nested","toSide":"top"},
-		{"id":"e7","fromNode":"sequences","fromSide":"right","toNode":"limit","toSide":"left"}
+	"edges": [
+		{"id":"ordered-sup","fromNode":"ordered","fromSide":"bottom","toNode":"sup","toSide":"top","toEnd":"arrow"},
+		{"id":"ordered-inf","fromNode":"ordered","fromSide":"bottom","toNode":"inf","toSide":"top","toEnd":"arrow"},
+		{"id":"ordered-sequences","fromNode":"ordered","fromSide":"bottom","toNode":"sequences","toSide":"top","toEnd":"arrow"},
+		{"id":"sup-completeness","fromNode":"sup","fromSide":"bottom","toNode":"completeness","toSide":"top","toEnd":"arrow"},
+		{"id":"sequences-limit","fromNode":"sequences","fromSide":"bottom","toNode":"limit","toSide":"top","toEnd":"arrow"},
+		{"id":"completeness-consequences","fromNode":"completeness","fromSide":"bottom","toNode":"consequences","toSide":"top","toEnd":"arrow"},
+		{"id":"consequences-archimedes","fromNode":"consequences","fromSide":"bottom","toNode":"archimedes","toSide":"top","toEnd":"arrow"},
+		{"id":"consequences-nested","fromNode":"consequences","fromSide":"bottom","toNode":"nested","toSide":"top","toEnd":"arrow"},
+		{"id":"archimedes-rational-density","fromNode":"archimedes","fromSide":"bottom","toNode":"rational-density","toSide":"top","toEnd":"arrow"}
 	]
 }
